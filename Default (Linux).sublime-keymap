@@ -1,0 +1,6 @@
+[
+  { "keys": ["ctrl+m+o"], "command": "prompt_open_folder" },
+  { "keys": ["ctrl+l"], "command": "focus_side_bar" },
+  { "keys": ["alt+up"], "command": "swap_line_up" },
+  { "keys": ["alt+down"], "command": "swap_line_down" }
+]

@@ -1,0 +1,21 @@
+{
+    "font_size": 13,
+    "theme": "Adaptive.sublime-theme",
+    "color_scheme": "Packages/Theme - Afterglow/Afterglow-markdown.tmTheme",
+
+    "ignored_packages": [
+        "Vintage",
+    ],
+
+    "index_files": true,
+    "auto_complete": true,
+    "show_definitions": true,
+
+    // Cho phép popup hover
+    "show_hover": true,
+
+    // Hiện inlay hints từ rust-analyzer
+    "lsp_inlay_hints": true,
+    "dark_color_scheme": "Mariana.sublime-color-scheme",
+    "light_color_scheme": "Breakers.sublime-color-scheme",
+}

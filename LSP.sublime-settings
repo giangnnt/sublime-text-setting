@@ -1,0 +1,87 @@
+{
+    "only_show_lsp_completions": true,
+    "auto_show_diagnostics_panel": false,
+    "show_diagnostics_count_in_view_status": true,
+    "show_symbol_action_links": true,
+    "lsp_format_on_save": true,
+
+    "clients": {
+        "rust-analyzer": {
+            "enabled": true,
+            "command": ["rust-analyzer"],
+            "scopes": ["source.rust"],
+            "syntaxes": ["Packages/Rust/Rust.sublime-syntax"],
+            "languageId": "rust",
+            "settings": {
+                "rust-analyzer": {
+                    "cargo": {
+                        "allFeatures": true
+                    },
+                    "checkOnSave": {
+                        "command": "clippy"
+                    },
+                    "hover": {
+                        "documentation": {
+                            "enable": true
+                        },
+                        "linksInHover": true
+                    },
+                    "inlayHints": {
+                        "enable": true,
+                        "typeHints": {
+                            "enable": true
+                        },
+                        "parameterHints": {
+                            "enable": true
+                        },
+                        "chainingHints": {
+                            "enable": true
+                        }
+                    },
+                    "diagnostics": {
+                        "enable": true
+                    },
+                    "completion": {
+                        "autoimport": { "enable": true }
+                    },
+                    "procMacro": {
+                        "enable": true
+                    },
+                    "rustfmt": {
+                        "enableRangeFormatting": true
+                    }
+                }
+            }
+        },
+        "gopls": {
+            "enabled": true,
+            "command": ["gopls"],
+            "scopes": ["source.go"],
+            "syntaxes": ["Packages/Go/Go.sublime-syntax"],
+            "languageId": "go",
+            "settings": {
+                "gopls": {
+                    "ui.diagnostic.set": "all",
+                    "ui.diagnostic.changed": true,
+                    "staticcheck": true,
+                    "completeUnimported": true,
+                    "ui.completion.usePlaceholders": true,
+                    "ui.inlayhint.compositeLiteralFields": true,
+                    "ui.inlayhint.compositeLiteralTypes": true,
+                    "ui.inlayhint.constantValues": true,
+                    "ui.inlayhint.functionTypeParameters": true,
+                    "ui.inlayhint.parameterNames": true,
+                    "ui.documentation.hoverKind": "FullDocumentation",
+                    "ui.codelenses": {
+                        "gc_details": true
+                    },
+                    "vulncheck": "Imports"
+                }
+            }
+        }
+    },
+
+    "env": {
+        "PATH": "/usr/local/go/bin:/home/nguyengiang/go/bin:$PATH"
+    }
+}
